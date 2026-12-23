@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<signos>
+    <signo>
+        <nome>Áries</nome>
+        <inicio>03-21</inicio>
+        <fim>04-19</fim>
+        <descricao>Quem tem Sol em Áries costuma viver no agora; além de possuir um grande prazer em existir, ação e decisão também podem ser algumas de suas marcas. A liderança é uma característica forte no signo, que pode ser usada para o empreendedorismo.</descricao>
+        <positivos>Coragem, liderança, energia</positivos>
+        <negativos>Impulsividade, agressividade</negativos>
+    </signo>
+    <signo>
+        <nome>Touro</nome>
+        <inicio>04-20</inicio>
+        <fim>05-20</fim>
+        <descricao>Quem tem Sol em Touro costuma não abrir mão do que traz conforto e bem-estar, mas pode ter a possessividade em evidência. O signo preza pela beleza física e pela gula. A satisfação de Touro vem do contato com todos os cinco sentidos.</descricao>
+        <positivos>Lealdade, paciência, estabilidade</positivos>
+        <negativos>Teimosia, materialismo</negativos>
+    </signo>
+    <signo>
+        <nome>Gêmeos</nome>
+        <inicio>05-21</inicio>
+        <fim>06-20</fim>
+        <descricao>Quem tem Sol em Gêmeos costuma apreciar novas ideias, novos lugares e novas pessoas. Gêmeos tem carisma de sobra e tende a fazer amigos com muita facilidade. A superficialidade e a inconsequência também podem ser algumas das marcas do signo.</descricao>
+        <positivos>Versatilidade, inteligência, sociabilidade</positivos>
+        <negativos>Superficialidade, inquietação</negativos>
+    </signo>
+    <signo>
+        <nome>Câncer</nome>
+        <inicio>06-21</inicio>
+        <fim>07-22</fim>
+        <descricao>Quem tem Sol em Câncer costuma buscar o que lhe traz segurança. O signo é maternal e emotivo e tem uma proximidade com o apego ao passado. Câncer costuma ter a intuição acentuada, sentir as coisas no ar e captar tudo logo no primeiro olhar.</descricao>
+        <positivos>Intuição, carinho, lealdade</positivos>
+        <negativos>Mudança de humor, apego excessivo</negativos>
+    </signo>
+    <signo>
+        <nome>Leão</nome>
+        <inicio>07-23</inicio>
+        <fim>08-22</fim>
+        <descricao>Quem tem Sol em Leão costuma amar plateias e aplausos. O signo tem a coragem e o humor como marcas registradas, mas também o orgulho e o autoritarismo. Leão geralmente valoriza as oportunidades e aproveita cada momento, sabe amar e ter generosidade.</descricao>
+        <positivos>Coragem, generosidade, entusiasmo</positivos>
+        <negativos>Arrogância, orgulho</negativos>
+    </signo>
+    <signo>
+        <nome>Virgem</nome>
+        <inicio>08-23</inicio>
+        <fim>09-22</fim>
+        <descricao>Quem tem Sol em Virgem costuma buscar constantemente a perfeição, tudo sempre poderia estar um pouco melhor. Signo observador, que costuma identificar o detalhe que ninguém mais percebe. Virgem tem praticidade e organização, mas também pode ser frio e cético.</descricao>
+        <positivos>Organização, precisão, análise</positivos>
+        <negativos>Crítica excessiva, perfeccionismo</negativos>
+    </signo>
+    <signo>
+        <nome>Libra</nome>
+        <inicio>09-23</inicio>
+        <fim>10-22</fim>
+        <descricao>Quem tem Sol em Libra costuma buscar sempre o equilíbrio e conviver com a indecisão. Regido por Vênus, o signo tem uma aproximação natural com as artes. Libra costuma ter ética, mas também pode ter vaidade em excesso e comportamentos considerados de “mau gosto”.</descricao>
+        <positivos>Diplomacia, charme, equilíbrio</positivos>
+        <negativos>Indecisão, superficialidade</negativos>
+    </signo>
+    <signo>
+        <nome>Escorpião</nome>
+        <inicio>10-23</inicio>
+        <fim>11-21</fim>
+        <descricao>Quem tem Sol em Escorpião costuma ter muita perspicácia, não é a toa que são naturalmente detetives. O sexto sentido do signo alerta para possíveis “perigos” logo de cara. Escorpião tem uma capacidade de regeneração única, mas também pode ter muitos ciúmes.</descricao>
+        <positivos>Determinação, lealdade, profundidade</positivos>
+        <negativos>Ciúme, possessividade</negativos>
+    </signo>
+    <signo>
+        <nome>Sagitário</nome>
+        <inicio>11-22</inicio>
+        <fim>12-21</fim>
+        <descricao>Quem tem Sol em Sagitário costuma ser viajante, sua casa é o mundo inteiro. O signo viaja muito também em sua própria mente. Não tente aprisionar Sagitário de nenhuma forma, ele não aceita limites. Otimista e jovial, pode ter exageros e uma dose de deboche.</descricao>
+        <positivos>Entusiasmo, liberdade, honestidade</positivos>
+        <negativos>Impulsividade, irresponsabilidade</negativos>
+    </signo>
+    <signo>
+        <nome>Capricórnio</nome>
+        <inicio>12-22</inicio>
+        <fim>01-19</fim>
+        <descricao>Quem tem Sol em Capricórnio costuma ter seus propósitos e metas bem definidos. Signo de praticidade que segue as regras do jogo tem total noção dos seus limites. Capricórnio é maduro e bem humorado, mas também pode ser frio nas relações e um tanto pessimista.</descricao>
+        <positivos>Disciplina, foco, paciência</positivos>
+        <negativos>Rigidez, frieza</negativos>
+    </signo>
+    <signo>
+        <nome>Aquário</nome>
+        <inicio>01-20</inicio>
+        <fim>02-18</fim>
+        <descricao>Quem tem Sol em Aquário costuma ter a amizade como cartão de visita e ter uma conexão intensa com a liberdade. Signo idealista, tende a dar preferência aos diálogos racionais. Aquário é solidário e humano, também pode ser radical e bem “do contra”.</descricao>
+        <positivos>Inovação, idealismo, visão</positivos>
+        <negativos>Imprevisibilidade, distanciamento emocional</negativos>
+    </signo>
+    <signo>
+        <nome>Peixes</nome>
+        <inicio>02-19</inicio>
+        <fim>03-20</fim>
+        <descricao>Quem tem Sol em Peixes costuma entender tudo sem precisar de muitas palavras, possuem uma sensibilidade superior. Signo compassivo e inspirador, Peixes tende a ter uma forte conexão com a espiritualidade, mas pode se iludir com certa facilidade.</descricao>
+        <positivos>Compaixão, imaginação, sensibilidade</positivos>
+        <negativos>Fuga da realidade, indecisão</negativos>
+    </signo>
+</signos>

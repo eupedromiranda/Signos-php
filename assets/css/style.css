@@ -1,0 +1,188 @@
+/* Fundo animado com elementos zodiacais */
+body {
+  background-color: #2c2c3e;
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Fundo animado com GIF zodiacal */
+body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+ background: url('../../images/zodiaco.gif') no-repeat center center;
+  background-size: cover;
+  background-position: center;
+  animation: backgroundAnimation 60s linear infinite;
+  opacity: 0.15;
+  z-index: -1;
+}
+
+@keyframes backgroundAnimation {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+/* Cabeçalho e rodapé refinados */
+header, footer {
+  background-color: #1f1f2b;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Título principal */
+h2 {
+  color: #9b59b6;
+  font-size: 2.6em;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  font-family: 'Cursive', sans-serif;
+  text-transform: uppercase;
+  background: linear-gradient(to right, #9b59b6, #8e44ad);
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: textGlow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes textGlow {
+  0% {
+    text-shadow: 0 0 10px rgba(142, 68, 173, 0.7), 0 0 20px rgba(142, 68, 173, 0.7);
+  }
+  100% {
+    text-shadow: 0 0 20px rgba(142, 68, 173, 1), 0 0 30px rgba(142, 68, 173, 0.8);
+  }
+}
+
+/* Formulário refinado */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* Inputs */
+input[type="date"] {
+  background-color: #444;
+  color: #f5f5f5;
+  font-size: 1.1em;
+  border-radius: 12px;
+  border: 2px solid #9b59b6;
+  padding: 14px;
+  width: 100%;
+}
+
+input[type="date"]:focus {
+  border-color: #8e44ad;
+  background-color: #555;
+  box-shadow: 0 0 10px rgba(142, 68, 173, 0.7);
+  outline: none;
+}
+
+/* Botões */
+button {
+  background-color: #9b59b6;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 1.2em;
+}
+
+button:hover {
+  background-color: #8e44ad;
+}
+
+button:active {
+  transform: scale(0.98);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilo de links */
+a {
+  color: #9b59b6;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #8e44ad;
+}
+
+/* Título principal */
+h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #4CAF50;
+    text-shadow: 0 0 10px rgba(0, 200, 83, 0.8);
+    margin-bottom: 2rem;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Container do signo */
+.signo-alert {
+    padding: 20px;
+    border-radius: 12px;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(4px);
+    transition: all 0.3s ease;
+}
+
+/* Título do signo */
+.signo-titulo {
+    font-family: 'Roboto', sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    margin-bottom: 10px;
+}
+
+/* Descrição do signo */
+.signo-descricao {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Botão voltar */
+.btn {
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-color: #333;
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #555;
+}
+
+.signo-alert p {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    color: #f0f0f0;
+}
